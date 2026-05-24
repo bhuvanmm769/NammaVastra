@@ -1,0 +1,2 @@
+rootProject.name = "NammaVastra"
+include ':app'

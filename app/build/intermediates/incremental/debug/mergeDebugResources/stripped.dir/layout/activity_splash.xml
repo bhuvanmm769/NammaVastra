@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/brand_dark"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ನಮ್ಮ ವಸ್ತ್ರ"
+        android:textColor="@color/brand_gold"
+        android:textSize="18sp"
+        android:letterSpacing="0.15"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Namma Vastra"
+        android:textColor="@color/brand_cream"
+        android:textSize="38sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WEAVER TO MARKET"
+        android:textColor="@color/brand_gold"
+        android:textSize="11sp"
+        android:letterSpacing="0.25"
+        android:layout_marginTop="8dp"/>
+
+    <View
+        android:layout_width="60dp"
+        android:layout_height="2dp"
+        android:background="@color/brand_gold"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ilkal · Molakalmuru · Karnataka"
+        android:textColor="@color/brand_muted"
+        android:textSize="13sp"/>
+
+</LinearLayout>

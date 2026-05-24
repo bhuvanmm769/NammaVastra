@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/brand_dark"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/brand_gold"
+            android:textSize="12sp"
+            android:letterSpacing="0.05"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="What's selling in cities"
+            android:textColor="@color/brand_cream"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TRENDING STYLES"
+        android:textColor="@color/brand_brown"
+        android:textSize="10sp"
+        android:letterSpacing="0.15"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTrends"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:clipToPadding="false"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="POPULAR COLOR PALETTE THIS SEASON"
+        android:textColor="@color/brand_brown"
+        android:textSize="10sp"
+        android:letterSpacing="0.15"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <View android:layout_width="36dp" android:layout_height="36dp" android:layout_margin="4dp"
+            android:background="@drawable/circle_swatch" android:backgroundTint="#D4B896"/>
+        <View android:layout_width="36dp" android:layout_height="36dp" android:layout_margin="4dp"
+            android:background="@drawable/circle_swatch" android:backgroundTint="#B8C4A8"/>
+        <View android:layout_width="36dp" android:layout_height="36dp" android:layout_margin="4dp"
+            android:background="@drawable/circle_swatch" android:backgroundTint="#C4A8B8"/>
+        <View android:layout_width="36dp" android:layout_height="36dp" android:layout_margin="4dp"
+            android:background="@drawable/circle_swatch" android:backgroundTint="#D4C896"/>
+        <View android:layout_width="36dp" android:layout_height="36dp" android:layout_margin="4dp"
+            android:background="@drawable/circle_swatch" android:backgroundTint="#A8BEC8"/>
+        <View android:layout_width="36dp" android:layout_height="36dp" android:layout_margin="4dp"
+            android:background="@drawable/circle_swatch" android:backgroundTint="#C8A8A8"/>
+        <View android:layout_width="36dp" android:layout_height="36dp" android:layout_margin="4dp"
+            android:background="@drawable/circle_swatch" android:backgroundTint="#B0C8B0"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WEAVER TIP"
+        android:textColor="@color/brand_brown"
+        android:textSize="10sp"
+        android:letterSpacing="0.15"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.cardview.widget.CardView
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/brand_dark"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💡 This Month's Insight"
+                android:textColor="@color/brand_gold"
+                android:textSize="13sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pastel and earthy tones are dominating Bengaluru boutiques this season. Sarees with soft borders and minimal zari are selling 3x faster than heavy bridal work in urban markets."
+                android:textColor="@color/brand_cream"
+                android:textSize="13sp"
+                android:lineSpacingMultiplier="1.5"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

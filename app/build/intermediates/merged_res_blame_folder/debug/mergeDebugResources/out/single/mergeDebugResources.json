@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\layout_item_gallery.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\layout\\item_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\drawable_circle_swatch.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\drawable\\circle_swatch.xml"
+    },
+    {
+        "merged": "com.nammaVastra.app-debug-32:/layout_activity_loom_gallery.xml.flat",
+        "source": "com.nammaVastra.app-main-34:/layout/activity_loom_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\layout_activity_loom_gallery.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\layout\\activity_loom_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.nammaVastra.app-debug-32:/layout_activity_splash.xml.flat",
+        "source": "com.nammaVastra.app-main-34:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\layout_activity_price_calculator.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\layout\\activity_price_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\layout_activity_trend_board.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\layout\\activity_trend_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\layout_activity_weaver_story.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\layout\\activity_weaver_story.xml"
+    },
+    {
+        "merged": "com.nammaVastra.app-debug-32:/layout_activity_trend_board.xml.flat",
+        "source": "com.nammaVastra.app-main-34:/layout/activity_trend_board.xml"
+    },
+    {
+        "merged": "com.nammaVastra.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.nammaVastra.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nammaVastra.app-debug-32:/layout_item_trend.xml.flat",
+        "source": "com.nammaVastra.app-main-34:/layout/item_trend.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\layout_item_trend.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\layout\\item_trend.xml"
+    },
+    {
+        "merged": "com.nammaVastra.app-debug-32:/layout_item_gallery.xml.flat",
+        "source": "com.nammaVastra.app-main-34:/layout/item_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\drawable_input_bg.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\drawable\\input_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.nammaVastra.app-debug-32:/layout_activity_price_calculator.xml.flat",
+        "source": "com.nammaVastra.app-main-34:/layout/activity_price_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.nammaVastra.app-debug-32:/layout_item_story.xml.flat",
+        "source": "com.nammaVastra.app-main-34:/layout/item_story.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\layout_item_story.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\layout\\item_story.xml"
+    },
+    {
+        "merged": "com.nammaVastra.app-debug-32:/layout_activity_weaver_story.xml.flat",
+        "source": "com.nammaVastra.app-main-34:/layout/activity_weaver_story.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\drawable_ic_launcher_fg.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\drawable\\ic_launcher_fg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-debug-32:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Bhuvan M.M\\.gradle\\daemon\\8.13\\com.nammaVastra.app-main-34:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    }
+]
